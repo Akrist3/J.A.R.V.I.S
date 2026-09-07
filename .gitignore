@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# IDE / Editor
+.idea/
+.vscode/
+
+# Local configuration & environment variables
+.env
+
+# Generated AI responses
+Openai/
